@@ -1,0 +1,16 @@
+# 测试临时目录：正常结束时会被清理，异常中断可能残留
+.atlas-browser-*/
+.atlas-fixture-*/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 本地截图输出（ATLAS_SHOT 指向项目根时可能留下自定义文件名，按需补充）
+# *.local.png

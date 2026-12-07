@@ -1,0 +1,10 @@
+[
+  {"id":"start","name":"开始使用","eyebrow":"SETUP","intro":"先确认 Git 的版本和提交身份，再选择新建仓库或克隆已有项目。","tip":"新项目用 init，已有项目用 clone；两条路选一条即可。"},
+  {"id":"inspect","name":"查看状态和差异","eyebrow":"INSPECT","intro":"先看哪些文件变了，再决定要查看未暂存、已暂存还是已经提交的改动。","tip":"status 回答「哪些文件变了」，diff 回答「具体变了什么」。"},
+  {"id":"commit","name":"暂存与提交","eyebrow":"RECORD","intro":"挑选这次要保存的改动，再把暂存区记录成一个有说明的提交。","tip":"提交前看一次 git diff --staged，确认没有带入无关文件或密钥。"},
+  {"id":"branch","name":"分支与合并","eyebrow":"BRANCH","intro":"在独立分支上工作，确认目标分支后再把完成的改动合进去。","tip":"merge 会把指定分支合入你现在所在的分支，而不是相反。"},
+  {"id":"remote","name":"远端协作","eyebrow":"SYNC","intro":"查看远端、取回更新、发布分支或标签，弄清本地和远端分别在哪里。","tip":"fetch 取回远端更新但不替你合并；push 才会修改远端引用。"},
+  {"id":"undo","name":"撤销与恢复","eyebrow":"RECOVER","intro":"先确认改动是否已暂存、已提交、已推送，再选择不会误伤其他工作的做法。","tip":"暂存错了但想保留文件，看 restore --staged；已经分享的提交，优先看 revert。"},
+  {"id":"history","name":"历史整理与排错","eyebrow":"INVESTIGATE","intro":"临时收起现场、整理本地历史，或从一行代码追查到引入问题的提交。","tip":"准备整理历史时，先确认工作区状态和哪些提交已经共享。"},
+  {"id":"tools","name":"多工作区与交付","eyebrow":"TOOLKIT","intro":"并行处理分支、管理子模块，或把版本文件与仓库历史打包交付。","tip":"archive 导出版本文件；如果还要传递提交历史，请查 bundle。"}
+]
